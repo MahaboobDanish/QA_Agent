@@ -1,0 +1,50 @@
+Build a grounded Q/A Agent with LangChain, Granite 3 and RAG
+
+This guided project demonstrates how to use LangChain to create a question and answer agent based on a large language model (LLM) and retrieval augmented generation (RAG) technology.
+
+Introduction
+Imagine that you have a large collection of documents and you want to find the answer to a question. You could read through all of the documents to find the answer, but that would be a time-consuming process. Instead, you can use a question-answering agent to find the answer for you. This project explains how to use LangChain to build a question-answering agent that leverages a large language model (LLM) and retrieval augmented generation (RAG) technology to find the answer to a question.
+
+What does this guided project do?
+Leveraging the IBM watsonx Granite Generation 3 LLM and LangChain, you learn to set up and configure these tools to create a highly accurate RAG pipeline. This hands-on project is perfect for data scientists, AI enthusiasts, and developers who want to acquire practical AI skills that can be applied in real-world scenarios. In just 30 minutes, you gain valuable experience that will enhance your portfolio and open up new possibilities in the field of artificial intelligence.
+
+Objectives
+After completing this lab you will be able to:
+
+- Understand how to use the IBM watsonx Granite LLM and its applications in AI-driven solutions.
+- Develop the skills to create a RAG pipeline.
+- Gain practical experience in developing a question-answering agent that can be used in various real-world applications.
+
+Background
+What is a large language model (LLM)
+Large language models are a type of artificial intelligence model that is trained on a large corpus of text data. LLMs are designed to generate human-like text responses to a wide range of questions. They are based on the Transformer architecture and are pretrained on a variety of language tasks to improve their performance.
+
+What is LangChain
+LangChain is an open source orchestration framework for the development of applications using LLMs. Available in both Python- and JavaScript-based libraries, LangChain’s tools and APIs simplify the process of building LLM-driven applications like chatbots and virtual agents. 
+
+What is watsonx Granite
+Watsonx Granite is a family of AI models that are built for business and engineered from scratch to help ensure trust and scalability in AI-driven applications.
+
+Benefits of watsonx Granite
+1. Open: With a principled approach to data transparency, model alignment, and security red teaming, IBM has been delivering truly open source Granite models under an Apache 2.0 license to empower developers to bring trusted, safe generative AI into mission-critical applications and workflows.
+2. Performant: IBM Granite models deliver best-in-class performance in coding, and above-par performance in targeted language tasks and use cases at lower latencies, with continuous, iterative improvements by using pioneering techniques from IBM Research and contributions from open source.
+3. Efficient: With a fraction of the compute capacity, inferencing costs, and energy consumption demanded by general-purpose models, Granite models enable developers to experiment, build, and scale more generative AI applications while staying well within the budgetary limits of their departments.
+
+What is retrieval augmented generation (RAG)
+LLMs can be inconsistent. Sometimes they correctly answer the questions, and other times they respond with random facts from their training data. If they occasionally sound like they have no idea what they’re saying, it’s because they don’t. LLMs know how words relate statistically, but not what they mean.
+
+RAG is an AI framework for improving the quality of LLM-generated responses by grounding the model on external sources of knowledge to supplement the LLM’s internal representation of information.
+
+What is a question-answering agent
+A question-answering agent is a type of artificial intelligence system that is designed to generate responses to questions. It is typically based on an LLM that is trained on a variety of language tasks. Question-answering agents are used in a wide range of applications, including chatbots, search engines, and virtual assistants.
+
+Setup
+For this lab, you use the following libraries:
+
+langchain for integrating language models and retrieval models.
+ibm-watsonx-ai for accessing the watsonx Granite language model.
+wget for downloading files from the internet.
+sentence-transformers for computing dense vector representations for sentences, paragraphs, and images.
+chromadb for an open source embedding database.
+pydantic for data validation.
+sqlalchemy for SQL toolkit and Object-Relational Mapping (ORM).
